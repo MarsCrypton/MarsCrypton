@@ -1,19 +1,12 @@
-# Hi, I'm Aliaksei (Mars) Karshunkou
+# Mars Crypton (Aliaksei Karshunkou)
 
-I build products together with AI agents.
+I run [Korasaka](https://korasaka.com), an AI-native software studio. We build polished software fast, using frontier AI models from leading AI companies.
 
-**What I work with**
-- AI agents and MCP (Model Context Protocol)
-- API integrations: OpenAI and Claude APIs, Google Sheets through MCP
-- Voice assistants
-- Smart home: Mi Home and Home Assistant
+- **Custom websites** that make a sharp first impression and give visitors a reason to act.
+- **AI for your business** that takes repetitive work off your plate.
+- **Mobile apps** that feel right from the first tap.
+- **Custom software** built around the way your business works.
 
-**My own project here**
-- [cop-v1](https://github.com/MarsCrypton/cop-v1): an order panel for cTrader (C#, .NET 6). You set a risk percent, and it sizes the order volume from the distance to the stop loss, the same rule every time.
+Have a project in mind? Send me the short version. The messy version works, too.
 
-**Forks**
-The other repositories are forks I keep to study open-source AI agents and tools.
-
-**Find me**
-- LinkedIn: https://www.linkedin.com/in/mars-korasaka/
-- X: https://x.com/karshunkou
+[Website](https://korasaka.com) · [Email](mailto:contact@korasaka.com) · [LinkedIn](https://www.linkedin.com/in/mars-korasaka/) · [X](https://x.com/karshunkou)
