@@ -1,4 +1,4 @@
-# Mars Crypton (Aliaksei Karshunkou)
+# Mars Crypton
 
 I run [Korasaka](https://korasaka.com), an AI-native software studio. We build polished software fast, using frontier AI models from leading AI companies.
 
@@ -9,4 +9,4 @@ I run [Korasaka](https://korasaka.com), an AI-native software studio. We build p
 
 Have a project in mind? Send me the short version. The messy version works, too.
 
-[Website](https://korasaka.com) · [Email](mailto:contact@korasaka.com) · [LinkedIn](https://www.linkedin.com/in/mars-korasaka/) · [X](https://x.com/karshunkou)
+[Website](https://korasaka.com) · [Email](mailto:contact@korasaka.com) · [LinkedIn](https://www.linkedin.com/in/mars-korasaka/)
